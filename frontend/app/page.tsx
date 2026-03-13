@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Title from "@/componets/Title";
+
 
 export default function Home() {
   return (
@@ -65,4 +65,3 @@ export default function Home() {
   );
 }
 
-export default Title; 
